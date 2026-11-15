@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 04</title>
+    <script src="script.js"></script>
+
+    <style>
+        .informacao {
+            font-family: Arial;
+            color: blue;
+            font-size: 24pt;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exercício 04</h1>
+    <br>
+
+    <label>Digite a sua altura:</label>
+    <input type="number" id="altura" step="any">
+    <br>
+
+    <label>Digite o seu peso:</label>
+    <input type="number" id="peso" step="any">
+    <br>
+
+    <label>Digite seu sexo: m/f</label>
+    <input type="text" id="sexo">
+    <br>
+
+    <button onclick="imc()">Mostra Condição</button>
+
+    <p class="informacao">IMC: <span id="valorIMC"></span></p>
+    <p class="informacao">Resultado: <span id="resultado"></span></p>
+
+</body>
+</html>
